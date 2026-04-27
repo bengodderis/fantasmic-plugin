@@ -1,0 +1,19 @@
+name: FantasmicShow
+version: 1.0.0
+main: net.fairytalepark.fantasmic.FantasmicPlugin
+api-version: "1.21"
+description: Fantasmic Theater Plugin for Fairytale Park
+
+commands:
+  fantasmicshow:
+    description: Fantasmic Theater admin command
+    permission: fantasmic.admin
+    usage: /fantasmicshow <setspawn|delspawn|spawn|bypass|give|setstatus|info|reload>
+
+permissions:
+  fantasmic.admin:
+    description: Access to all /fantasmicshow commands
+    default: op
+  fantasmic.bypass.spawn:
+    description: Bypass theater spawn on join
+    default: false
